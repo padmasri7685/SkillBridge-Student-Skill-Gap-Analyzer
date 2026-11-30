@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SkillBridge – Student Skill Gap Analyzer</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><h1>SkillBridge – Student Skill Gap Analyzer</h1><p>Compare your skills with a target role, see missing skills, and build a learning checklist with progress saved in your browser.</p></header><main class="wrap">
+<section class="card"><h2>Choose a career goal</h2><div class="grid"><label>Target role<select id="role"><option>Data Analyst</option><option>Python Developer</option><option>Web Developer</option><option>AI / ML Beginner</option></select></label><label>Your skills (comma-separated)<input id="skills" placeholder="e.g. Excel, Python, SQL"></label><button id="compare" class="primary">Find my skill gaps</button></div></section>
+<section id="result" class="card hidden"><h2>Your skill report</h2><p id="summary"></p><h3>Already have</h3><div id="have" class="chips"></div><h3>Skills to learn</h3><div id="gaps" class="checklist"></div><p class="muted">Tick skills as you learn them. Your checklist is saved in this browser.</p></section>
+</main><footer>Student project demo • Data is saved locally in this browser</footer><script src="app.js"></script></body></html>
